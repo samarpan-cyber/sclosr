@@ -1,0 +1,127 @@
+{
+ "version": "0.4",
+ "title": "sclosr home",
+ "type": "page",
+ "content": [
+  {
+   "id": "025fbb0",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "column": "0",
+     "row": "0",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    },
+    "margin": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    },
+    "css_classes": "sclosr-root"
+   },
+   "elements": [
+    {
+     "id": "8d8647a",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<link rel=\"stylesheet\" href=\"https://YOUR-VERCEL-URL.vercel.app/assets/style.css\">\n<link rel=\"stylesheet\" href=\"https://YOUR-VERCEL-URL.vercel.app/assets/wp-overrides.css\">\n<div class=\"prog\" aria-hidden=\"true\"></div>\n<header class=\"nav\"><div class=\"wrap\"><a class=\"logo\" href=\"/\" aria-label=\"sclosr home\">sclosr<i></i></a><nav class=\"nav-links\" aria-label=\"Main\"><a href=\"/services/\">Services</a><a href=\"/process/\">Process</a><a href=\"/about/\">About</a><a href=\"/contact/\">Contact</a><a class=\"btn btn-primary\" href=\"/contact/\">Explain your issue<svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 10h12M11 5l5 5-5 5\"/></svg></a></nav>\n       <button class=\"burger\" aria-label=\"Menu\" aria-expanded=\"false\"><span></span><span></span></button></div></header>\n<div class=\"sheet\" aria-label=\"Menu\"><a class=\"big\" href=\"/services/\">Services</a><a class=\"big\" href=\"/process/\">Process</a><a class=\"big\" href=\"/about/\">About</a><a class=\"big\" href=\"/contact/\">Contact</a><a class=\"btn btn-primary\" href=\"/contact/\">Explain your issue<svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 10h12M11 5l5 5-5 5\"/></svg></a></div>"
+     },
+     "elements": []
+    },
+    {
+     "id": "653ed75",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<section id=\"main\" class=\"hero\" data-theme=\"forest\"><div class=\"orbs\" aria-hidden=\"true\"><i></i><i></i><i></i></div>\n  <div class=\"wrap\">\n    <div class=\"hero-grid\">\n      <div>\n        <span class=\"eyebrow\" data-reveal>Sales closing, done with you</span>\n        <h1 class=\"h-xl\" data-split>Warm leads. Cold outcomes. <em>Let's fix that.</em></h1>\n        <p class=\"lead\" data-reveal style=\"--d:.25s\">I step into your sales process and help you close the deals you already paid to find. Personally, not through a team of juniors.</p>\n        <div class=\"btn-row\" data-reveal style=\"--d:.35s\"><a class=\"btn btn-primary\" href=\"/contact/\">Explain your issue<svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 10h12M11 5l5 5-5 5\"/></svg></a><a class=\"btn btn-ghost\" href=\"/process/\">See how it works<svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 10h12M11 5l5 5-5 5\"/></svg></a></div>\n      </div>\n      <div class=\"hero-viz\" data-reveal style=\"--d:.3s\" role=\"img\" aria-label=\"Animation of leads moving through a funnel. Some drop out along the way, the rest pass through sclosr and close.\"><canvas id=\"funnel\"></canvas></div>\n    </div>\n    <div class=\"facts\" data-reveal>\n      <div><b>1</b><span>closer on your deals</span></div>\n      <div><b>0</b><span>handoffs or middlemen</span></div>\n      <div><b>Live</b><span>work inside real conversations</span></div>\n    </div>\n  </div>\n</section>"
+     },
+     "elements": []
+    },
+    {
+     "id": "643ed5c",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<section class=\"marquee-s\" data-theme=\"forest\"><div class=\"marquee\" aria-label=\"Things buyers say when a deal stalls\"><div class=\"mq-row\"><span>Let me think about it.</span><span>Send me a proposal.</span><span>Now isn't the right time.</span><span>We'll circle back.</span><span>Can you do a discount?</span><span>I need to ask my partner.</span><span>Just email me the details.</span><span>We're talking to a few other people.</span><span>Let me think about it.</span><span>Send me a proposal.</span><span>Now isn't the right time.</span><span>We'll circle back.</span><span>Can you do a discount?</span><span>I need to ask my partner.</span><span>Just email me the details.</span><span>We're talking to a few other people.</span></div><div class=\"mq-row\"><span>We're talking to a few other people.</span><span>Just email me the details.</span><span>I need to ask my partner.</span><span>Can you do a discount?</span><span>We'll circle back.</span><span>Now isn't the right time.</span><span>Send me a proposal.</span><span>Let me think about it.</span><span>We're talking to a few other people.</span><span>Just email me the details.</span><span>I need to ask my partner.</span><span>Can you do a discount?</span><span>We'll circle back.</span><span>Now isn't the right time.</span><span>Send me a proposal.</span><span>Let me think about it.</span></div></div></section>"
+     },
+     "elements": []
+    },
+    {
+     "id": "633ed42",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<section class=\"sec\" data-theme=\"ink\"><div class=\"wrap\">\n  <span class=\"eyebrow\">The quiet part</span>\n  <p class=\"scrub\" data-scrub>You paid for the ad, the intro call and the follow up. Then the lead went quiet. That is not a lead problem. It is a <em>closing</em> problem, and closing can be learned, fixed and, honestly, enjoyed.</p>\n</div></section>"
+     },
+     "elements": []
+    },
+    {
+     "id": "623ed29",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<section class=\"sec\" data-theme=\"maroon\"><div class=\"wrap\">\n  <div class=\"head\">\n    <div><span class=\"eyebrow\" data-reveal>Quick diagnosis</span><h2 class=\"h-lg\" data-split>Where does your pipeline <em>go quiet?</em></h2></div>\n    <p class=\"lead\" data-reveal>Pick the moment your deals stall. I'll show you what is usually behind it.</p>\n  </div>\n  <div class=\"diag\" data-reveal>\n    <div class=\"diag-tabs\" role=\"tablist\" aria-label=\"Where deals stall\">\n      <button role=\"tab\" aria-selected=\"true\"><span>Before the first call</span><small>01</small></button><button role=\"tab\" aria-selected=\"false\"><span>After the first call</span><small>02</small></button><button role=\"tab\" aria-selected=\"false\"><span>After the proposal</span><small>03</small></button><button role=\"tab\" aria-selected=\"false\"><span>At the price</span><small>04</small></button><button role=\"tab\" aria-selected=\"false\"><span>At the final yes</span><small>05</small></button>\n    </div>\n    <div class=\"diag-panel\">\n      <div class=\"diag-body\" role=\"tabpanel\"><div><span class=\"tag\">Leak 01</span><h3>Leads cool off before you ever speak.</h3><p>Slow or generic first replies tell a buyer they are one of many. I rework your opening message and set a response rhythm that earns the call.</p></div><div class=\"fix\"><span class=\"tag\">My move</span><p>Rewrite the first touch and tighten your speed to reply.</p></div></div><div class=\"diag-body\" role=\"tabpanel\" hidden><div><span class=\"tag\">Leak 02</span><h3>The call felt great. Nothing followed.</h3><p>Friendly chats without real discovery leave the buyer with no reason to move. I sharpen the questions that reveal what the problem is costing them.</p></div><div class=\"fix\"><span class=\"tag\">My move</span><p>Rebuild discovery and lock a next step before the call ends.</p></div></div><div class=\"diag-body\" role=\"tabpanel\" hidden><div><span class=\"tag\">Leak 03</span><h3>Proposals get opened, then ghosted.</h3><p>A proposal sent before the buyer is convinced is just a PDF. I fix what happens before it lands and how it gets presented.</p></div><div class=\"fix\"><span class=\"tag\">My move</span><p>Present it live instead of sending it cold.</p></div></div><div class=\"diag-body\" role=\"tabpanel\" hidden><div><span class=\"tag\">Leak 04</span><h3>Price becomes the whole conversation.</h3><p>When value is vague, cost is all that is left to discuss. I help you frame your number so it holds without a discount.</p></div><div class=\"fix\"><span class=\"tag\">My move</span><p>Anchor on value first, then defend the number calmly.</p></div></div><div class=\"diag-body\" role=\"tabpanel\" hidden><div><span class=\"tag\">Leak 05</span><h3>Everyone agrees. Nobody signs.</h3><p>Usually there is a hidden decision maker or a missing next step. I help you find both and close the loop.</p></div><div class=\"fix\"><span class=\"tag\">My move</span><p>Map who actually signs, then book the signature instead of another catch up.</p></div></div>\n    </div>\n  </div>\n  <div style=\"margin-top:44px\" data-reveal><a class=\"btn btn-ghost\" href=\"/contact/\">Not sure which one? Tell me what you see<svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 10h12M11 5l5 5-5 5\"/></svg></a></div>\n</div></section>"
+     },
+     "elements": []
+    },
+    {
+     "id": "613ed10",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<section class=\"sec\" data-theme=\"navy\"><div class=\"wrap\">\n  <span class=\"eyebrow\" data-reveal>What changes</span>\n  <h2 class=\"h-lg\" data-split style=\"margin-bottom:clamp(40px,6vw,80px)\">Less chasing. <em>More signing.</em></h2>\n  <div class=\"outs\" data-reveal>\n    <article><span class=\"big\">01</span><h3>Deals that finish</h3><p>Stalled conversations get a clear path to a yes or a clean no.</p></article>\n    <article><span class=\"big\">02</span><h3>Calls with a point</h3><p>Every conversation ends with a next step someone actually agreed to.</p></article>\n    <article><span class=\"big\">03</span><h3>Time back</h3><p>You stop babysitting dead leads and spend hours on the live ones.</p></article>\n  </div>\n</div></section>"
+     },
+     "elements": []
+    },
+    {
+     "id": "603ecf7",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<section class=\"sec\" data-theme=\"olive\"><div class=\"wrap\">\n  <div class=\"head\">\n    <div><span class=\"eyebrow\" data-reveal>Built for</span><h2 class=\"h-lg\" data-split>People who sell <em>something real.</em></h2></div>\n    <p class=\"lead\" data-reveal>If a human has to say yes before money moves, this is for you.</p>\n  </div>\n  <div class=\"chips\" data-reveal><span>Founders</span><span>Agencies</span><span>Consultants</span><span>B2B startups</span><span>Service businesses</span><span>Small sales teams</span><span>Freelancers with big quotes</span><span>Coaches</span></div>\n</div></section>"
+     },
+     "elements": []
+    },
+    {
+     "id": "5f3ecde",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<section class=\"sec cta\" data-theme=\"ember\"><div class=\"big-ring\" aria-hidden=\"true\"></div><div class=\"wrap\"><h2 class=\"h-lg\" data-split>Your next close is probably <em>already in your inbox.</em></h2><div data-reveal><a class=\"btn btn-primary\" href=\"/contact/\">Explain your issue<svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 10h12M11 5l5 5-5 5\"/></svg></a></div></div></section>"
+     },
+     "elements": []
+    },
+    {
+     "id": "2e39b7e",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<footer class=\"foot\"><div class=\"wrap\">\n        <div class=\"foot-top\">\n          <p class=\"tag\">Closing is a skill. Borrow mine.</p>\n          <nav aria-label=\"Footer\"><div><b>Explore</b><a href=\"/services/\">Services</a><a href=\"/process/\">Process</a><a href=\"/about/\">About</a><a href=\"/contact/\">Contact</a></div><div><b>Start</b><a href=\"/contact/\">Explain your issue</a><a href=\"/lp/\">Leads not closing?</a></div></nav>\n        </div>\n        <div class=\"foot-word\" aria-hidden=\"true\">sclosr</div>\n        <div class=\"foot-bar\"><span>&copy; <span class=\"year\">2026</span> sclosr. All rights reserved.</span><span>Built for people who sell.</span></div>\n      </div></footer>\n<script>window.SCLOSR_API=\"https://YOUR-VERCEL-URL.vercel.app/api/inquiry\";</script>\n<script src=\"https://YOUR-VERCEL-URL.vercel.app/assets/main.js\" defer></script>"
+     },
+     "elements": []
+    }
+   ]
+  }
+ ],
+ "page_settings": {
+  "template": "elementor_canvas",
+  "hide_title": "yes",
+  "post_title": "sclosr | Sales closing, done with you"
+ }
+}

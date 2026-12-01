@@ -1,0 +1,91 @@
+{
+ "version": "0.4",
+ "title": "sclosr contact",
+ "type": "page",
+ "content": [
+  {
+   "id": "070006a",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "column": "0",
+     "row": "0",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    },
+    "margin": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    },
+    "css_classes": "sclosr-root"
+   },
+   "elements": [
+    {
+     "id": "3ce4421",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<link rel=\"stylesheet\" href=\"https://YOUR-VERCEL-URL.vercel.app/assets/style.css\">\n<link rel=\"stylesheet\" href=\"https://YOUR-VERCEL-URL.vercel.app/assets/wp-overrides.css\">\n<div class=\"prog\" aria-hidden=\"true\"></div>\n<header class=\"nav\"><div class=\"wrap\"><a class=\"logo\" href=\"/\" aria-label=\"sclosr home\">sclosr<i></i></a><nav class=\"nav-links\" aria-label=\"Main\"><a href=\"/services/\">Services</a><a href=\"/process/\">Process</a><a href=\"/about/\">About</a><a href=\"/contact/\" aria-current=\"page\">Contact</a><a class=\"btn btn-primary\" href=\"/contact/\">Explain your issue<svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 10h12M11 5l5 5-5 5\"/></svg></a></nav>\n       <button class=\"burger\" aria-label=\"Menu\" aria-expanded=\"false\"><span></span><span></span></button></div></header>\n<div class=\"sheet\" aria-label=\"Menu\"><a class=\"big\" href=\"/services/\">Services</a><a class=\"big\" href=\"/process/\">Process</a><a class=\"big\" href=\"/about/\">About</a><a class=\"big\" href=\"/contact/\">Contact</a><a class=\"btn btn-primary\" href=\"/contact/\">Explain your issue<svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 10h12M11 5l5 5-5 5\"/></svg></a></div>"
+     },
+     "elements": []
+    },
+    {
+     "id": "6576d64",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<section id=\"main\" class=\"page-hero\" data-theme=\"ink\" style=\"padding-bottom:clamp(40px,6vw,80px)\"><div class=\"orbs\" aria-hidden=\"true\"><i></i><i></i><i></i></div><div class=\"wrap\">\n  <span class=\"eyebrow\" data-reveal>Contact</span>\n  <h1 class=\"h-xl\" data-split>Explain your issue. <em>I'll read every word.</em></h1>\n  <p class=\"lead\" data-reveal>Skip the polished pitch. Tell me where your leads stall and what you have already tried.</p>\n</div></section>"
+     },
+     "elements": []
+    },
+    {
+     "id": "6676d7d",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<section class=\"sec\" data-theme=\"ink\" style=\"padding-top:0\"><div class=\"wrap contact-grid\">\n  <div class=\"form\" data-reveal>\n    <form data-inquiry novalidate>\n      <label class=\"fld\"><span>Your name</span><input name=\"name\" autocomplete=\"name\" required placeholder=\"Jane Doe\"></label>\n      <label class=\"fld\"><span>Email or WhatsApp</span><input name=\"contact\" autocomplete=\"email\" required placeholder=\"you@company.com or +1 555 0100\"></label>\n      <label class=\"fld\"><span>Where do deals stall?</span><select name=\"stage\"><option>Before the first call</option><option>After the first call</option><option>After the proposal</option><option>At the price</option><option>At the final yes</option><option>Not sure yet</option></select></label>\n      <label class=\"fld\"><span>Roughly how many leads a month?</span><select name=\"volume\"><option>Under 20</option><option>20 to 100</option><option>100 or more</option><option>No idea yet</option></select></label>\n      <label class=\"fld\"><span>What's going on?</span><textarea name=\"issue\" required placeholder=\"We get plenty of interest, then people go quiet after the proposal...\"></textarea></label>\n      <input class=\"hp\" name=\"company\" tabindex=\"-1\" autocomplete=\"off\" aria-hidden=\"true\">\n      <button class=\"btn btn-primary\" type=\"submit\">Send it over<svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 10h12M11 5l5 5-5 5\"/></svg></button>\n      <div class=\"form-msg\" role=\"alert\"></div>\n      <p class=\"fine\">No newsletters. No spam. Just a reply.</p>\n    </form>\n    <div class=\"done\"><div class=\"check\"><svg viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"/></svg></div><h3>Got it.</h3><p class=\"sub\">Your message is with me now. Expect a reply from a human, not an autoresponder.</p></div>\n  </div>\n  <div data-reveal style=\"--d:.1s\">\n    <span class=\"eyebrow\">What happens next</span>\n    <ol class=\"steps-mini\">\n      <li><b>01</b><div><h4>I read it myself</h4><p>No inbox triage and no bots.</p></div></li>\n      <li><b>02</b><div><h4>You get a straight answer</h4><p>A few sharp questions, a call invite or an honest \"not for me\".</p></div></li>\n      <li><b>03</b><div><h4>We look at real deals</h4><p>If it fits, we start with your actual pipeline, not theory.</p></div></li>\n    </ol>\n  </div>\n</div></section>"
+     },
+     "elements": []
+    },
+    {
+     "id": "6776d96",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<section class=\"sec\" data-theme=\"violet\"><div class=\"wrap about-grid\">\n  <div class=\"sticky\"><span class=\"eyebrow\">FAQ</span><h2 class=\"h-lg\" data-split>Questions people <em>ask first.</em></h2></div>\n  <div data-reveal><details><summary>Do you replace my sales team?</summary><p>No. I work alongside them, join live conversations and leave your team stronger than I found it.</p></details><details><summary>Do I need a CRM?</summary><p>No. A spreadsheet and an inbox are enough to start.</p></details><details><summary>Do you guarantee results?</summary><p>No, and be wary of anyone who does. What I promise is honest effort, plain talk and a clear plan.</p></details><details><summary>How is pricing handled?</summary><p>We scope it on a call, based on how many deals you have and how much involvement you want.</p></details><details><summary>Will my leads know you are an outsider?</summary><p>That is your call. I can join as part of your team or openly as an advisor.</p></details></div>\n</div></section>"
+     },
+     "elements": []
+    },
+    {
+     "id": "5288279",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<footer class=\"foot\"><div class=\"wrap\">\n        <div class=\"foot-top\">\n          <p class=\"tag\">Closing is a skill. Borrow mine.</p>\n          <nav aria-label=\"Footer\"><div><b>Explore</b><a href=\"/services/\">Services</a><a href=\"/process/\">Process</a><a href=\"/about/\">About</a><a href=\"/contact/\">Contact</a></div><div><b>Start</b><a href=\"/contact/\">Explain your issue</a><a href=\"/lp/\">Leads not closing?</a></div></nav>\n        </div>\n        <div class=\"foot-word\" aria-hidden=\"true\">sclosr</div>\n        <div class=\"foot-bar\"><span>&copy; <span class=\"year\">2026</span> sclosr. All rights reserved.</span><span>Built for people who sell.</span></div>\n      </div></footer>\n<script>window.SCLOSR_API=\"https://YOUR-VERCEL-URL.vercel.app/api/inquiry\";</script>\n<script src=\"https://YOUR-VERCEL-URL.vercel.app/assets/main.js\" defer></script>"
+     },
+     "elements": []
+    }
+   ]
+  }
+ ],
+ "page_settings": {
+  "template": "elementor_canvas",
+  "hide_title": "yes",
+  "post_title": "Contact | sclosr"
+ }
+}

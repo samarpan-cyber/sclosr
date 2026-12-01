@@ -1,0 +1,109 @@
+{
+ "version": "0.4",
+ "title": "sclosr about",
+ "type": "page",
+ "content": [
+  {
+   "id": "1dccc3b",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "column": "0",
+     "row": "0",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    },
+    "margin": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    },
+    "css_classes": "sclosr-root"
+   },
+   "elements": [
+    {
+     "id": "0810f59",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<link rel=\"stylesheet\" href=\"https://YOUR-VERCEL-URL.vercel.app/assets/style.css\">\n<link rel=\"stylesheet\" href=\"https://YOUR-VERCEL-URL.vercel.app/assets/wp-overrides.css\">\n<div class=\"prog\" aria-hidden=\"true\"></div>\n<header class=\"nav\"><div class=\"wrap\"><a class=\"logo\" href=\"/\" aria-label=\"sclosr home\">sclosr<i></i></a><nav class=\"nav-links\" aria-label=\"Main\"><a href=\"/services/\">Services</a><a href=\"/process/\">Process</a><a href=\"/about/\" aria-current=\"page\">About</a><a href=\"/contact/\">Contact</a><a class=\"btn btn-primary\" href=\"/contact/\">Explain your issue<svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 10h12M11 5l5 5-5 5\"/></svg></a></nav>\n       <button class=\"burger\" aria-label=\"Menu\" aria-expanded=\"false\"><span></span><span></span></button></div></header>\n<div class=\"sheet\" aria-label=\"Menu\"><a class=\"big\" href=\"/services/\">Services</a><a class=\"big\" href=\"/process/\">Process</a><a class=\"big\" href=\"/about/\">About</a><a class=\"big\" href=\"/contact/\">Contact</a><a class=\"btn btn-primary\" href=\"/contact/\">Explain your issue<svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 10h12M11 5l5 5-5 5\"/></svg></a></div>"
+     },
+     "elements": []
+    },
+    {
+     "id": "cfe9680",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<section id=\"main\" class=\"page-hero\" data-theme=\"olive\"><div class=\"orbs\" aria-hidden=\"true\"><i></i><i></i><i></i></div><div class=\"wrap\">\n  <span class=\"eyebrow\" data-reveal>About</span>\n  <h1 class=\"h-xl\" data-split>One person. <em>On purpose.</em></h1>\n  <p class=\"lead\" data-reveal>sclosr is small by design. When you work with sclosr, you work with me. No strangers with a template, no ticket queue.</p>\n</div></section>"
+     },
+     "elements": []
+    },
+    {
+     "id": "cee9667",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<section class=\"sec\" data-theme=\"paper\"><div class=\"wrap about-grid\">\n  <div class=\"sticky\"><span class=\"eyebrow\">Why this exists</span><h2 class=\"h-lg\" data-split>I like the moment <em>a deal turns.</em></h2></div>\n  <div>\n    <p class=\"h-md\" style=\"font-weight:600;margin-bottom:28px\" data-reveal>The silence breaks. The buyer relaxes. The next step suddenly feels obvious.</p>\n    <p class=\"muted\" data-reveal>That moment is the best part of selling, and most businesses never get to make it happen on purpose.</p>\n    <p class=\"muted\" data-reveal>I started sclosr to be in that moment more often, on your side of the table. I join your process, work your leads next to you and make sure good conversations actually finish.</p>\n  </div>\n</div></section>"
+     },
+     "elements": []
+    },
+    {
+     "id": "cde964d",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<section class=\"sec\" data-theme=\"ink\"><div class=\"wrap about-grid\">\n  <div class=\"sticky\"><span class=\"eyebrow\">How I think</span><h2 class=\"h-lg\" data-split>Three <em>convictions.</em></h2></div>\n  <div>\n    <div class=\"belief\" data-reveal><h3>Closing is clarity, not pressure.</h3><p>Buyers do not resist a clear next step. They resist confusion. I help you clear the fog instead of pushing harder.</p></div>\n    <div class=\"belief\" data-reveal><h3>Most deals are lost earlier than you think.</h3><p>The no you heard at the price was often decided three messages ago. So we look upstream.</p></div>\n    <div class=\"belief\" data-reveal><h3>Good selling sounds like helping.</h3><p>If your offer solves a real problem, selling it is a service. I help you say so in plain words.</p></div>\n  </div>\n</div></section>"
+     },
+     "elements": []
+    },
+    {
+     "id": "cce9634",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<section class=\"sec\" data-theme=\"navy\"><div class=\"wrap\">\n  <div class=\"head\"><h2 class=\"h-lg\" data-split>Fit check, <em>in both directions.</em></h2><p class=\"lead\" data-reveal>Better to find out now than three weeks in.</p></div>\n  <div class=\"split2\">\n    <div class=\"card\" data-reveal><h3>Good fit</h3><ul class=\"ticks\"><li>You already have leads or inbound interest</li><li>You are open to changing how you sell</li><li>You want a closer, not a lecture</li></ul></div>\n    <div class=\"card\" data-reveal style=\"--d:.1s\"><h3>Not a fit</h3><ul class=\"ticks no\"><li>You have no leads yet and need lead generation</li><li>You expect guaranteed results with zero effort</li><li>You want someone to vanish with your leads and report back later</li></ul></div>\n  </div>\n</div></section>"
+     },
+     "elements": []
+    },
+    {
+     "id": "cbe961b",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<section class=\"sec cta\" data-theme=\"forest\"><div class=\"big-ring\" aria-hidden=\"true\"></div><div class=\"wrap\"><h2 class=\"h-lg\" data-split>Let's see if <em>we're a fit.</em></h2><div data-reveal><a class=\"btn btn-primary\" href=\"/contact/\">Explain your issue<svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 10h12M11 5l5 5-5 5\"/></svg></a></div></div></section>"
+     },
+     "elements": []
+    },
+    {
+     "id": "af77e33",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<footer class=\"foot\"><div class=\"wrap\">\n        <div class=\"foot-top\">\n          <p class=\"tag\">Closing is a skill. Borrow mine.</p>\n          <nav aria-label=\"Footer\"><div><b>Explore</b><a href=\"/services/\">Services</a><a href=\"/process/\">Process</a><a href=\"/about/\">About</a><a href=\"/contact/\">Contact</a></div><div><b>Start</b><a href=\"/contact/\">Explain your issue</a><a href=\"/lp/\">Leads not closing?</a></div></nav>\n        </div>\n        <div class=\"foot-word\" aria-hidden=\"true\">sclosr</div>\n        <div class=\"foot-bar\"><span>&copy; <span class=\"year\">2026</span> sclosr. All rights reserved.</span><span>Built for people who sell.</span></div>\n      </div></footer>\n<script>window.SCLOSR_API=\"https://YOUR-VERCEL-URL.vercel.app/api/inquiry\";</script>\n<script src=\"https://YOUR-VERCEL-URL.vercel.app/assets/main.js\" defer></script>"
+     },
+     "elements": []
+    }
+   ]
+  }
+ ],
+ "page_settings": {
+  "template": "elementor_canvas",
+  "hide_title": "yes",
+  "post_title": "About | sclosr"
+ }
+}

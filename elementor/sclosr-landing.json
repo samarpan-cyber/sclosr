@@ -1,0 +1,109 @@
+{
+ "version": "0.4",
+ "title": "sclosr landing",
+ "type": "page",
+ "content": [
+  {
+   "id": "ff5220d",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "column": "0",
+     "row": "0",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    },
+    "margin": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    },
+    "css_classes": "sclosr-root"
+   },
+   "elements": [
+    {
+     "id": "b95f4df",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<link rel=\"stylesheet\" href=\"https://YOUR-VERCEL-URL.vercel.app/assets/style.css\">\n<link rel=\"stylesheet\" href=\"https://YOUR-VERCEL-URL.vercel.app/assets/wp-overrides.css\">\n<div class=\"prog\" aria-hidden=\"true\"></div>\n<header class=\"nav\"><div class=\"wrap\"><a class=\"logo\" href=\"/\" aria-label=\"sclosr home\">sclosr<i></i></a><div class=\"nav-links\"><a class=\"btn btn-primary\" href=\"#apply\">Explain your issue<svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 10h12M11 5l5 5-5 5\"/></svg></a></div></div></header>\n"
+     },
+     "elements": []
+    },
+    {
+     "id": "ad35b8b",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<section id=\"main\" class=\"lp-hero\" data-theme=\"forest\"><div class=\"orbs\" aria-hidden=\"true\"><i></i><i></i><i></i></div>\n  <div class=\"wrap lp-grid\">\n    <div>\n      <div class=\"ticker\" data-reveal><i></i>Now taking on new clients</div>\n      <h1 data-split>Leads not getting closed? <em>We'll do that.</em></h1>\n      <p class=\"lead\" data-reveal style=\"--d:.2s\">I join your sales process and work your leads alongside you. Explain your issue and I'll tell you what is going wrong.</p>\n      <div class=\"facts\" data-reveal style=\"--d:.3s;margin-top:36px\"><div><b>1</b><span>person, start to finish</span></div><div><b>0</b><span>junior handoffs</span></div></div>\n    </div>\n    <div data-reveal style=\"--d:.25s\"><div class=\"form\" id=\"apply\">\n  <form data-inquiry novalidate>\n    <h2>Explain your issue</h2><p class=\"sub\">Two minutes. A real reply.</p>\n    <input type=\"hidden\" name=\"source\" value=\"landing\">\n    <label class=\"fld\"><span>Your name</span><input name=\"name\" autocomplete=\"name\" required placeholder=\"Jane Doe\"></label>\n    <label class=\"fld\"><span>Email or WhatsApp</span><input name=\"contact\" autocomplete=\"email\" required placeholder=\"you@company.com or +1 555 0100\"></label>\n    <label class=\"fld\"><span>What's not closing?</span><textarea name=\"issue\" required placeholder=\"Leads say they love it, then disappear...\"></textarea></label>\n    <input class=\"hp\" name=\"company\" tabindex=\"-1\" autocomplete=\"off\" aria-hidden=\"true\">\n    <button class=\"btn btn-primary\" type=\"submit\">Send it over<svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 10h12M11 5l5 5-5 5\"/></svg></button>\n    <div class=\"form-msg\" role=\"alert\"></div>\n    <p class=\"fine\">Your details stay with me.</p>\n  </form>\n  <div class=\"done\"><div class=\"check\"><svg viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"/></svg></div><h3>Received.</h3><p class=\"sub\">I'll read it and reply personally. Keep an eye on your inbox.</p></div>\n</div></div>\n  </div>\n</section>"
+     },
+     "elements": []
+    },
+    {
+     "id": "ac35b72",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<section class=\"sec\" data-theme=\"maroon\"><div class=\"wrap\">\n  <div class=\"head\"><div><span class=\"eyebrow\" data-reveal>Sound familiar?</span><h2 class=\"h-lg\" data-split>You've lived <em>at least one</em> of these.</h2></div></div>\n  <div class=\"signs\">\n    <div class=\"card sign\" data-reveal style=\"--d:0s\"><small>01</small><span>The call went brilliantly. Then silence.</span></div><div class=\"card sign\" data-reveal style=\"--d:0.1s\"><small>02</small><span>They asked for a proposal and vanished.</span></div><div class=\"card sign\" data-reveal style=\"--d:0s\"><small>03</small><span>They love it, but need to check with someone.</span></div><div class=\"card sign\" data-reveal style=\"--d:0.1s\"><small>04</small><span>You keep cutting your price just to get a yes.</span></div>\n  </div>\n</div></section>"
+     },
+     "elements": []
+    },
+    {
+     "id": "af35bbd",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<section class=\"sec\" data-theme=\"ink\"><div class=\"wrap\">\n  <div class=\"head\"><div><span class=\"eyebrow\" data-reveal>The fix</span><h2 class=\"h-lg\" data-split>Here's what changes <em>once I'm in.</em></h2></div></div>\n  <div class=\"beats\">\n    <div class=\"beat\" data-reveal><span>01</span><h3>I study your deals</h3><p>I read your threads and sit in on calls to find the exact point where momentum dies.</p></div>\n    <div class=\"beat\" data-reveal><span>02</span><h3>I step in where it counts</h3><p>On the calls and messages that decide the outcome, I'm the one in the room.</p></div>\n    <div class=\"beat\" data-reveal><span>03</span><h3>We make it repeatable</h3><p>Whatever worked becomes your standard way of selling, not a lucky streak.</p></div>\n  </div>\n</div></section>"
+     },
+     "elements": []
+    },
+    {
+     "id": "ae35ba4",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<section class=\"sec\" data-theme=\"navy\"><div class=\"wrap ba\">\n  <div>\n    <span class=\"eyebrow\" data-reveal>Same lead, different message</span>\n    <h2 class=\"h-lg\" data-split>Small rewrite. <em>Big difference.</em></h2>\n    <p class=\"lead\" data-reveal style=\"margin-top:22px\">Most stalled deals don't need more follow up. They need better follow up.</p>\n    <div class=\"switch\" data-v=\"before\" data-reveal><i></i><button data-v=\"before\" aria-pressed=\"true\">Before</button><button data-v=\"after\" aria-pressed=\"false\">After</button></div>\n  </div>\n  <div class=\"phone\" data-reveal style=\"--d:.15s\">\n    <div class=\"bar\"><span>Priya, Northline</span><span>Tuesday</span></div>\n    <div class=\"bubble them\">Sounds interesting. Let me think about it and get back to you.</div>\n    <div class=\"bubble me\" id=\"ba-msg\" data-before=\"Hi! Just checking in to see if you had any thoughts on our proposal.\" data-after=\"You said the Q1 launch is the hard deadline. If we start by the 15th, you make it. Want me to hold a slot while you check with your partner?\">Hi! Just checking in to see if you had any thoughts on our proposal.</div>\n    <div class=\"verdict bad\" id=\"ba-verdict\" data-before=\"Easy to ignore\" data-after=\"Specific, useful, hard to ignore\"><i></i><span id=\"ba-text\">Easy to ignore</span></div>\n  </div>\n</div></section>"
+     },
+     "elements": []
+    },
+    {
+     "id": "a935b26",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<section class=\"sec\" data-theme=\"olive\"><div class=\"wrap lp-grid\">\n  <div>\n    <span class=\"eyebrow\" data-reveal>Your move</span>\n    <h2 class=\"h-lg\" data-split>Let's get those leads <em>over the line.</em></h2>\n    <p class=\"lead\" data-reveal style=\"margin-top:22px\">Describe the stall in your own words. The messier, the better.</p>\n  </div>\n  <div data-reveal><div class=\"form\" >\n  <form data-inquiry novalidate>\n    <h2>Start here</h2><p class=\"sub\">Tell me what's stuck.</p>\n    <input type=\"hidden\" name=\"source\" value=\"landing\">\n    <label class=\"fld\"><span>Your name</span><input name=\"name\" autocomplete=\"name\" required placeholder=\"Jane Doe\"></label>\n    <label class=\"fld\"><span>Email or WhatsApp</span><input name=\"contact\" autocomplete=\"email\" required placeholder=\"you@company.com or +1 555 0100\"></label>\n    <label class=\"fld\"><span>What's not closing?</span><textarea name=\"issue\" required placeholder=\"Leads say they love it, then disappear...\"></textarea></label>\n    <input class=\"hp\" name=\"company\" tabindex=\"-1\" autocomplete=\"off\" aria-hidden=\"true\">\n    <button class=\"btn btn-primary\" type=\"submit\">Send it over<svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 10h12M11 5l5 5-5 5\"/></svg></button>\n    <div class=\"form-msg\" role=\"alert\"></div>\n    <p class=\"fine\">Your details stay with me.</p>\n  </form>\n  <div class=\"done\"><div class=\"check\"><svg viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"/></svg></div><h3>Received.</h3><p class=\"sub\">I'll read it and reply personally. Keep an eye on your inbox.</p></div>\n</div></div>\n</div></section>"
+     },
+     "elements": []
+    },
+    {
+     "id": "d041a6a",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<footer class=\"foot\"><div class=\"wrap\"><div class=\"foot-bar\"><span>&copy; <span class=\"year\">2026</span> sclosr</span><a href=\"/\">See the full site</a></div></div></footer>\n<script>window.SCLOSR_API=\"https://YOUR-VERCEL-URL.vercel.app/api/inquiry\";</script>\n<script src=\"https://YOUR-VERCEL-URL.vercel.app/assets/main.js\" defer></script>"
+     },
+     "elements": []
+    }
+   ]
+  }
+ ],
+ "page_settings": {
+  "template": "elementor_canvas",
+  "hide_title": "yes",
+  "post_title": "Leads not closing? We'll do that. | sclosr"
+ }
+}

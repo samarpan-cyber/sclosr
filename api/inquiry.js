@@ -5,6 +5,11 @@
 const clean = (v, max) => String(v ?? "").replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, "").trim().slice(0, max);
 
 export default async function handler(req, res) {
+  // Allow the WordPress site to post here. Set ALLOWED_ORIGIN (e.g. https://sclosr.com) to lock it down.
+  res.setHeader("Access-Control-Allow-Origin", process.env.ALLOWED_ORIGIN || "*");
+  res.setHeader("Access-Control-Allow-Methods", "POST, OPTIONS");
+  res.setHeader("Access-Control-Allow-Headers", "Content-Type");
+  if (req.method === "OPTIONS") return res.status(204).end();
   if (req.method !== "POST") return res.status(405).json({ error: "Method not allowed" });
   const b = typeof req.body === "string" ? JSON.parse(req.body || "{}") : req.body || {};
 

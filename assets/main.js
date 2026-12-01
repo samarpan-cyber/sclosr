@@ -5,6 +5,7 @@
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const fine = matchMedia("(hover:hover) and (pointer:fine)").matches;
   const body = document.body;
+  body.classList.add("sclosr-page");
   const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 
   /* ---------- Nav: scrolled state, hide on scroll down, mobile sheet ---------- */
@@ -206,7 +207,7 @@
       const data = Object.fromEntries(new FormData(form));
       data.page = location.pathname;
       try {
-        const res = await fetch("/api/inquiry", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) });
+        const res = await fetch(window.SCLOSR_API || "/api/inquiry", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) });
         if (!res.ok) throw new Error((await res.json().catch(() => ({}))).error || "failed");
         wrap.classList.add("sent");
       } catch (err) {

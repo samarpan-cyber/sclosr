@@ -11,6 +11,7 @@ const links = [
   ["/contact/", "Contact"],
 ];
 
+const registry = [];
 function layout({ title, desc, path, body, theme = "forest", lp = false }) {
   const navLinks = lp
     ? `<div class="nav-links"><a class="btn btn-primary" href="#apply">Explain your issue${arrow}</a></div>`
@@ -27,6 +28,8 @@ function layout({ title, desc, path, body, theme = "forest", lp = false }) {
         <div class="foot-word" aria-hidden="true">sclosr</div>
         <div class="foot-bar"><span>&copy; <span class="year">2026</span> sclosr. All rights reserved.</span><span>Built for people who sell.</span></div>
       </div></footer>`;
+  const header = `<header class="nav"><div class="wrap"><a class="logo" href="/" aria-label="sclosr home">sclosr<i></i></a>${navLinks}</div></header>`;
+  registry.push({ title, path, header, sheet, body, footer });
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -406,3 +409,35 @@ write("/", home); write("/services/", services); write("/process/", process); wr
 writeFileSync("dist/favicon.svg", `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#0c1f17"/><text x="30" y="46" font-family="Arial,sans-serif" font-weight="800" font-size="44" text-anchor="middle" fill="#eef2ea">s</text><circle cx="49" cy="43" r="5" fill="#d9631e"/></svg>`);
 writeFileSync("dist/robots.txt", "User-agent: *\nAllow: /\nDisallow: /lp/\n");
 console.log("built 6 pages");
+
+/* ---------------- ELEMENTOR TEMPLATES ----------------
+   SITE_URL = where style.css, main.js and fonts are served from (your Vercel URL, or a folder on your WordPress host).
+   Usage: SITE_URL=https://your-project.vercel.app node build.mjs */
+const BASE = (globalThis.process.env.SITE_URL || "https://YOUR-VERCEL-URL.vercel.app").replace(/\/$/, "");
+const hex = (seed) => { let h = 2166136261; for (const c of seed) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return (h >>> 0).toString(16).padStart(8, "0").slice(0, 7); };
+const zero = { unit: "px", top: "0", right: "0", bottom: "0", left: "0", isLinked: true };
+const widget = (seed, html) => ({ id: hex(seed), elType: "widget", widgetType: "html", settings: { html }, elements: [] });
+rmSync("elementor", { recursive: true, force: true });
+mkdirSync("elementor", { recursive: true });
+const names = { "/": "home", "/services/": "services", "/process/": "process", "/about/": "about", "/contact/": "contact", "/lp/": "landing" };
+for (const pg of registry) {
+  const slug = names[pg.path];
+  const sections = pg.body.split(/(?=<section )/).map((x) => x.trim()).filter(Boolean);
+  sections[0] = sections[0].replace("<section ", '<section id="main" ');
+  const head = `<link rel="stylesheet" href="${BASE}/assets/style.css">\n<link rel="stylesheet" href="${BASE}/assets/wp-overrides.css">\n<div class="prog" aria-hidden="true"></div>\n${pg.header}\n${pg.sheet}`;
+  const foot = `${pg.footer}\n<script>window.SCLOSR_API="${BASE}/api/inquiry";</script>\n<script src="${BASE}/assets/main.js" defer></script>`;
+  const parts = [["head", head], ...sections.map((h, i) => [`s${i}`, h]), ["foot", foot]];
+  const tpl = {
+    version: "0.4",
+    title: `sclosr ${slug}`,
+    type: "page",
+    content: [{
+      id: hex("root" + slug), elType: "container", isInner: false,
+      settings: { content_width: "full", flex_direction: "column", flex_gap: { unit: "px", column: "0", row: "0", isLinked: true }, padding: zero, margin: zero, css_classes: "sclosr-root" },
+      elements: parts.map(([k, h]) => widget(slug + k, h)),
+    }],
+    page_settings: { template: "elementor_canvas", hide_title: "yes", post_title: pg.title.replace(/"/g, "") },
+  };
+  writeFileSync(`elementor/sclosr-${slug}.json`, JSON.stringify(tpl, null, 1));
+}
+console.log("elementor templates written for", BASE);

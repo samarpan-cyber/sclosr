@@ -1,0 +1,100 @@
+{
+ "version": "0.4",
+ "title": "sclosr services",
+ "type": "page",
+ "content": [
+  {
+   "id": "df989eb",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "column": "0",
+     "row": "0",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    },
+    "margin": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    },
+    "css_classes": "sclosr-root"
+   },
+   "elements": [
+    {
+     "id": "e656397",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<link rel=\"stylesheet\" href=\"https://YOUR-VERCEL-URL.vercel.app/assets/style.css\">\n<link rel=\"stylesheet\" href=\"https://YOUR-VERCEL-URL.vercel.app/assets/wp-overrides.css\">\n<div class=\"prog\" aria-hidden=\"true\"></div>\n<header class=\"nav\"><div class=\"wrap\"><a class=\"logo\" href=\"/\" aria-label=\"sclosr home\">sclosr<i></i></a><nav class=\"nav-links\" aria-label=\"Main\"><a href=\"/services/\" aria-current=\"page\">Services</a><a href=\"/process/\">Process</a><a href=\"/about/\">About</a><a href=\"/contact/\">Contact</a><a class=\"btn btn-primary\" href=\"/contact/\">Explain your issue<svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 10h12M11 5l5 5-5 5\"/></svg></a></nav>\n       <button class=\"burger\" aria-label=\"Menu\" aria-expanded=\"false\"><span></span><span></span></button></div></header>\n<div class=\"sheet\" aria-label=\"Menu\"><a class=\"big\" href=\"/services/\">Services</a><a class=\"big\" href=\"/process/\">Process</a><a class=\"big\" href=\"/about/\">About</a><a class=\"big\" href=\"/contact/\">Contact</a><a class=\"btn btn-primary\" href=\"/contact/\">Explain your issue<svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 10h12M11 5l5 5-5 5\"/></svg></a></div>"
+     },
+     "elements": []
+    },
+    {
+     "id": "6cb3fb2",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<section id=\"main\" class=\"page-hero\" data-theme=\"forest\"><div class=\"orbs\" aria-hidden=\"true\"><i></i><i></i><i></i></div><div class=\"wrap\">\n  <span class=\"eyebrow\" data-reveal>Services</span>\n  <h1 class=\"h-xl\" data-split>Six ways I get inside your <em>sales process.</em></h1>\n  <p class=\"lead\" data-reveal>Pick one, stack a few, or just describe the mess and I'll point at the right starting place.</p>\n</div></section>"
+     },
+     "elements": []
+    },
+    {
+     "id": "6db3fcb",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<section class=\"sec\" data-theme=\"ink\" style=\"padding-top:0\"><div class=\"wrap\">\n  <div class=\"head\"><h2 class=\"h-lg\" data-split>Hands on, <em>not hands off.</em></h2><p class=\"lead\" data-reveal>Everything below happens inside your real deals. No slide decks about pipelines.</p></div>\n  <div class=\"grid-3\"><article class=\"card\" data-reveal style=\"--d:0s\"><span class=\"num\">01</span><h3>Live call support</h3><p>I join your calls, quietly or not, and step in when a deal needs a closer. Afterward you get notes you can actually use.</p></article><article class=\"card\" data-reveal style=\"--d:0.08s\"><span class=\"num\">02</span><h3>Deal reviews</h3><p>We go through your open deals one by one. Which are real, which are polite maybes, and what to do about each.</p></article><article class=\"card\" data-reveal style=\"--d:0.16s\"><span class=\"num\">03</span><h3>Follow up systems</h3><p>Sequences and cadences that sound like a person wrote them, because one did.</p></article><article class=\"card\" data-reveal style=\"--d:0s\"><span class=\"num\">04</span><h3>Objection playbooks</h3><p>Price, timing, \"let me think\". Answers written in your voice and tested on your own leads.</p></article><article class=\"card\" data-reveal style=\"--d:0.08s\"><span class=\"num\">05</span><h3>Proposal and pricing</h3><p>How you present, how you frame the number, and how you hold it without flinching.</p></article><article class=\"card\" data-reveal style=\"--d:0.16s\"><span class=\"num\">06</span><h3>Pipeline audit</h3><p>A full read of your funnel from first touch to signature, ending in a ranked list of where money leaks.</p></article></div>\n</div></section>"
+     },
+     "elements": []
+    },
+    {
+     "id": "6ab3f80",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<section class=\"sec\" data-theme=\"paper\"><div class=\"wrap\">\n  <div class=\"head\"><div><span class=\"eyebrow\">Engagement</span><h2 class=\"h-lg\" data-split>Three ways to <em>work together.</em></h2></div><p class=\"lead\" data-reveal>Every engagement is scoped to your pipeline, your deal size and how deep you want me in.</p></div>\n  <div class=\"fmt\">\n    <article class=\"card\" data-reveal><span class=\"num\">Sprint</span><h3>A focused stretch</h3><p>A defined window to audit, patch and prove the fixes on live leads.</p><div class=\"best\"><b>Best when</b>You know something is broken and want it found fast.</div></article>\n    <article class=\"card\" data-reveal style=\"--d:.08s\"><span class=\"num\">Embedded</span><h3>Inside your week</h3><p>I sit in your process on an ongoing basis and join the deals that matter.</p><div class=\"best\"><b>Best when</b>Leads arrive steadily and you want a closer on call.</div></article>\n    <article class=\"card\" data-reveal style=\"--d:.16s\"><span class=\"num\">Single deal</span><h3>One big one</h3><p>A single high value opportunity gets a dedicated closer from first call to signature.</p><div class=\"best\"><b>Best when</b>One contract could change your quarter.</div></article>\n  </div>\n</div></section>"
+     },
+     "elements": []
+    },
+    {
+     "id": "6bb3f99",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<section class=\"sec cta\" data-theme=\"violet\"><div class=\"big-ring\" aria-hidden=\"true\"></div><div class=\"wrap\"><h2 class=\"h-lg\" data-split>Not sure what fits? <em>Describe the mess.</em></h2><div data-reveal><a class=\"btn btn-primary\" href=\"/contact/\">Explain your issue<svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 10h12M11 5l5 5-5 5\"/></svg></a></div></div></section>"
+     },
+     "elements": []
+    },
+    {
+     "id": "01db4b6",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<footer class=\"foot\"><div class=\"wrap\">\n        <div class=\"foot-top\">\n          <p class=\"tag\">Closing is a skill. Borrow mine.</p>\n          <nav aria-label=\"Footer\"><div><b>Explore</b><a href=\"/services/\">Services</a><a href=\"/process/\">Process</a><a href=\"/about/\">About</a><a href=\"/contact/\">Contact</a></div><div><b>Start</b><a href=\"/contact/\">Explain your issue</a><a href=\"/lp/\">Leads not closing?</a></div></nav>\n        </div>\n        <div class=\"foot-word\" aria-hidden=\"true\">sclosr</div>\n        <div class=\"foot-bar\"><span>&copy; <span class=\"year\">2026</span> sclosr. All rights reserved.</span><span>Built for people who sell.</span></div>\n      </div></footer>\n<script>window.SCLOSR_API=\"https://YOUR-VERCEL-URL.vercel.app/api/inquiry\";</script>\n<script src=\"https://YOUR-VERCEL-URL.vercel.app/assets/main.js\" defer></script>"
+     },
+     "elements": []
+    }
+   ]
+  }
+ ],
+ "page_settings": {
+  "template": "elementor_canvas",
+  "hide_title": "yes",
+  "post_title": "Services | sclosr"
+ }
+}

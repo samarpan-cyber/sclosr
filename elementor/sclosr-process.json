@@ -1,0 +1,100 @@
+{
+ "version": "0.4",
+ "title": "sclosr process",
+ "type": "page",
+ "content": [
+  {
+   "id": "60e59af",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "column": "0",
+     "row": "0",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    },
+    "margin": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    },
+    "css_classes": "sclosr-root"
+   },
+   "elements": [
+    {
+     "id": "d8b0b09",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<link rel=\"stylesheet\" href=\"https://YOUR-VERCEL-URL.vercel.app/assets/style.css\">\n<link rel=\"stylesheet\" href=\"https://YOUR-VERCEL-URL.vercel.app/assets/wp-overrides.css\">\n<div class=\"prog\" aria-hidden=\"true\"></div>\n<header class=\"nav\"><div class=\"wrap\"><a class=\"logo\" href=\"/\" aria-label=\"sclosr home\">sclosr<i></i></a><nav class=\"nav-links\" aria-label=\"Main\"><a href=\"/services/\">Services</a><a href=\"/process/\" aria-current=\"page\">Process</a><a href=\"/about/\">About</a><a href=\"/contact/\">Contact</a><a class=\"btn btn-primary\" href=\"/contact/\">Explain your issue<svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 10h12M11 5l5 5-5 5\"/></svg></a></nav>\n       <button class=\"burger\" aria-label=\"Menu\" aria-expanded=\"false\"><span></span><span></span></button></div></header>\n<div class=\"sheet\" aria-label=\"Menu\"><a class=\"big\" href=\"/services/\">Services</a><a class=\"big\" href=\"/process/\">Process</a><a class=\"big\" href=\"/about/\">About</a><a class=\"big\" href=\"/contact/\">Contact</a><a class=\"btn btn-primary\" href=\"/contact/\">Explain your issue<svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 10h12M11 5l5 5-5 5\"/></svg></a></div>"
+     },
+     "elements": []
+    },
+    {
+     "id": "6a78c98",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<section id=\"main\" class=\"page-hero\" data-theme=\"navy\"><div class=\"orbs\" aria-hidden=\"true\"><i></i><i></i><i></i></div><div class=\"wrap\">\n  <span class=\"eyebrow\" data-reveal>Process</span>\n  <h1 class=\"h-xl\" data-split>Five steps from <em>stuck to signed.</em></h1>\n  <p class=\"lead\" data-reveal>No mystery method. Just a sensible order of operations.</p>\n</div></section>"
+     },
+     "elements": []
+    },
+    {
+     "id": "6978c7e",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<section class=\"pin\" data-theme=\"violet\" style=\"--n:5\">\n  <div class=\"pin-in wrap\">\n    <div class=\"pin-num\" aria-hidden=\"true\"><span class=\"on\">1</span><span class=\"\">2</span><span class=\"\">3</span><span class=\"\">4</span><span class=\"\">5</span></div>\n    <div class=\"pin-steps\"><div class=\"pin-step on\" data-n=\"STEP 01\"><h3>You explain the mess</h3><p>A short conversation. You tell me what is stuck and I ask the annoying but useful questions.</p></div><div class=\"pin-step\" data-n=\"STEP 02\"><h3>I read your pipeline</h3><p>I look at your leads, your messages and your offer. Patterns show up faster than you would think.</p></div><div class=\"pin-step\" data-n=\"STEP 03\"><h3>I join live deals</h3><p>I step into real conversations with real stakes. No role play, no mock calls.</p></div><div class=\"pin-step\" data-n=\"STEP 04\"><h3>We patch the leaks</h3><p>Scripts, follow ups and habits get rewritten exactly where they were failing.</p></div><div class=\"pin-step\" data-n=\"STEP 05\"><h3>I step back</h3><p>As your team gets sharper, I pull away. The goal is not to need me forever.</p></div></div>\n    <div class=\"rail\" aria-hidden=\"true\"><i></i></div>\n  </div>\n</section>"
+     },
+     "elements": []
+    },
+    {
+     "id": "6878c65",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<section class=\"sec\" data-theme=\"paper\"><div class=\"wrap about-grid\">\n  <div class=\"sticky\"><span class=\"eyebrow\">Your side</span><h2 class=\"h-lg\" data-split>Bring <em>three things.</em></h2></div>\n  <div>\n    <ul class=\"ticks\" style=\"margin-top:0;gap:0\">\n      <li style=\"padding:28px 0;border-bottom:1px solid var(--line);font:650 clamp(1.3rem,2.4vw,2rem)/1.2 var(--f-display);letter-spacing:-.03em\" data-reveal>A list of your live deals</li>\n      <li style=\"padding:28px 0;border-bottom:1px solid var(--line);font:650 clamp(1.3rem,2.4vw,2rem)/1.2 var(--f-display);letter-spacing:-.03em\" data-reveal>Access to your inbox, CRM or a plain spreadsheet</li>\n      <li style=\"padding:28px 0;border-bottom:1px solid var(--line);font:650 clamp(1.3rem,2.4vw,2rem)/1.2 var(--f-display);letter-spacing:-.03em\" data-reveal>Thirty honest minutes about what is going wrong</li>\n    </ul>\n    <p class=\"muted\" style=\"margin-top:28px\" data-reveal>That is the whole shopping list. I bring the rest.</p>\n  </div>\n</div></section>"
+     },
+     "elements": []
+    },
+    {
+     "id": "6778c4c",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<section class=\"sec cta\" data-theme=\"maroon\"><div class=\"big-ring\" aria-hidden=\"true\"></div><div class=\"wrap\"><h2 class=\"h-lg\" data-split>Ready to <em>start at step one?</em></h2><div data-reveal><a class=\"btn btn-primary\" href=\"/contact/\">Explain your issue<svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 10h12M11 5l5 5-5 5\"/></svg></a></div></div></section>"
+     },
+     "elements": []
+    },
+    {
+     "id": "c789979",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<footer class=\"foot\"><div class=\"wrap\">\n        <div class=\"foot-top\">\n          <p class=\"tag\">Closing is a skill. Borrow mine.</p>\n          <nav aria-label=\"Footer\"><div><b>Explore</b><a href=\"/services/\">Services</a><a href=\"/process/\">Process</a><a href=\"/about/\">About</a><a href=\"/contact/\">Contact</a></div><div><b>Start</b><a href=\"/contact/\">Explain your issue</a><a href=\"/lp/\">Leads not closing?</a></div></nav>\n        </div>\n        <div class=\"foot-word\" aria-hidden=\"true\">sclosr</div>\n        <div class=\"foot-bar\"><span>&copy; <span class=\"year\">2026</span> sclosr. All rights reserved.</span><span>Built for people who sell.</span></div>\n      </div></footer>\n<script>window.SCLOSR_API=\"https://YOUR-VERCEL-URL.vercel.app/api/inquiry\";</script>\n<script src=\"https://YOUR-VERCEL-URL.vercel.app/assets/main.js\" defer></script>"
+     },
+     "elements": []
+    }
+   ]
+  }
+ ],
+ "page_settings": {
+  "template": "elementor_canvas",
+  "hide_title": "yes",
+  "post_title": "Process | sclosr"
+ }
+}
