@@ -40,7 +40,7 @@
      "elType": "widget",
      "widgetType": "html",
      "settings": {
-      "html": "<link rel=\"stylesheet\" href=\"https://YOUR-VERCEL-URL.vercel.app/assets/style.css\">\n<link rel=\"stylesheet\" href=\"https://YOUR-VERCEL-URL.vercel.app/assets/wp-overrides.css\">\n<div class=\"prog\" aria-hidden=\"true\"></div>\n<header class=\"nav\"><div class=\"wrap\"><a class=\"logo\" href=\"/\" aria-label=\"sclosr home\">sclosr<i></i></a><div class=\"nav-links\"><a class=\"btn btn-primary\" href=\"#apply\">Explain your issue<svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 10h12M11 5l5 5-5 5\"/></svg></a></div></div></header>\n"
+      "html": "<link rel=\"stylesheet\" href=\"https://sclosr-kappa.vercel.app/assets/style.css\">\n<link rel=\"stylesheet\" href=\"https://sclosr-kappa.vercel.app/assets/wp-overrides.css\">\n<div class=\"prog\" aria-hidden=\"true\"></div>\n<header class=\"nav\"><div class=\"wrap\"><a class=\"logo\" href=\"/\" aria-label=\"sclosr home\">sclosr<i></i></a><div class=\"nav-links\"><a class=\"btn btn-primary\" href=\"#apply\">Explain your issue<svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 10h12M11 5l5 5-5 5\"/></svg></a></div></div></header>\n"
      },
      "elements": []
     },
@@ -94,7 +94,7 @@
      "elType": "widget",
      "widgetType": "html",
      "settings": {
-      "html": "<footer class=\"foot\"><div class=\"wrap\"><div class=\"foot-bar\"><span>&copy; <span class=\"year\">2026</span> sclosr</span><a href=\"/\">See the full site</a></div></div></footer>\n<script>window.SCLOSR_API=\"https://YOUR-VERCEL-URL.vercel.app/api/inquiry\";</script>\n<script src=\"https://YOUR-VERCEL-URL.vercel.app/assets/main.js\" defer></script>"
+      "html": "<footer class=\"foot\"><div class=\"wrap\"><div class=\"foot-bar\"><span>&copy; <span class=\"year\">2026</span> sclosr</span><a href=\"/\">See the full site</a></div></div></footer>\n<script>window.SCLOSR_API=\"https://sclosr-kappa.vercel.app/api/inquiry\";</script>\n<script src=\"https://sclosr-kappa.vercel.app/assets/main.js\" defer></script>"
      },
      "elements": []
     }
