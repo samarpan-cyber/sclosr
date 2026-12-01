@@ -417,7 +417,7 @@ const BASE = (globalThis.process.env.SITE_URL || "https://YOUR-VERCEL-URL.vercel
 const hex = (seed) => { let h = 2166136261; for (const c of seed) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return (h >>> 0).toString(16).padStart(8, "0").slice(0, 7); };
 const zero = { unit: "px", top: "0", right: "0", bottom: "0", left: "0", isLinked: true };
 const widget = (seed, html) => ({ id: hex(seed), elType: "widget", widgetType: "html", settings: { html }, elements: [] });
-rmSync("elementor", { recursive: true, force: true });
+rmSync("elementor", { recursive: true, force: true }); // generated only; docs live in ELEMENTOR.md
 mkdirSync("elementor", { recursive: true });
 const names = { "/": "home", "/services/": "services", "/process/": "process", "/about/": "about", "/contact/": "contact", "/lp/": "landing" };
 for (const pg of registry) {

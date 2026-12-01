@@ -14,3 +14,5 @@ Set one of these Vercel environment variables, then redeploy:
 - `INQUIRY_WEBHOOK` to POST leads to Zapier, Make, Slack, n8n or a Google Apps Script
 
 Until one is set, the form shows an error instead of silently dropping leads.
+
+Importing into WordPress/Elementor: see [ELEMENTOR.md](ELEMENTOR.md).
